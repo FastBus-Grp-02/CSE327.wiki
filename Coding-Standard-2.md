@@ -1,6 +1,7 @@
-Project Name: FastBus
+**Project Name: FastBus**
 Author: Md Al Amin Anick
-Python Naming Conventions Guideline
+
+**Python Naming Conventions Guideline**
 
 **General Rules:**
 * Use descriptive, meaningful names.
@@ -32,15 +33,16 @@ Cons:
 * May take time to learn naming rules
 
 **Quick Example**
-MAX_SEATS_PER_TICKET = 6
 
-def __init__(self, passenger_name, ticket_id):
-    self.passenger_name = passenger_name
-    self.ticket_id = ticket_id
-    self.is_valid = False
+>  MAX_SEATS_PER_TICKET = 6
 
-def validate_ticket(self, bus_id):
-    if bus_id.startswith("BUS"):
-        self.is_valid = True
-        return True
-    return False
+>  def __init__(self, passenger_name, ticket_id):
+>     self.passenger_name = passenger_name
+>      self.ticket_id = ticket_id
+>      self.is_valid = False
+
+>  def validate_ticket(self, bus_id):
+>      if bus_id.startswith("BUS"):
+>          self.is_valid = True
+>          return True
+>      return False
