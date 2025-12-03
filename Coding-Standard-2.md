@@ -32,17 +32,15 @@ Cons:
 * May take time to learn naming rules
 
 **Quick Example**
-class BusTicket:
-    
-    MAX_SEATS_PER_TICKET = 6
-    
-    def __init__(self, passenger_name, ticket_id):
-        self.passenger_name = passenger_name
-        self.ticket_id = ticket_id
-        self.is_valid = False
-    
-    def validate_ticket(self, bus_id):
-        if bus_id.startswith("BUS"):
-            self.is_valid = True
-            return True
-        return False
+MAX_SEATS_PER_TICKET = 6
+
+def __init__(self, passenger_name, ticket_id):
+    self.passenger_name = passenger_name
+    self.ticket_id = ticket_id
+    self.is_valid = False
+
+def validate_ticket(self, bus_id):
+    if bus_id.startswith("BUS"):
+        self.is_valid = True
+        return True
+    return False
